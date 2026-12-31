@@ -28,6 +28,7 @@ Web agents are AI systems that can browse, interact with, and automate tasks on 
 - [Induced AI](https://induced.ai) — AI-powered platform combining browser automation with human-in-the-loop workflows.
 - [MultiOn](https://theagi.company) — AI agent platform for autonomous web task completion. Formerly multion.ai.
 - [Convergence AI](https://convergence.ai) — Autonomous web agents for enterprise automation.
+- [Oya Browser](https://oyabrowser.com) — Real Chrome browser for AI agents with persistent logins, record-and-replay playbooks, and HIPAA compliance. Free desktop app, paid cloud.
 
 ### Open-Source Frameworks
 
